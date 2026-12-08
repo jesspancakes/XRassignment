@@ -2,6 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="1_l1omc"]
 [ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="2_gc7y7"]
+[ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="2_gqs4i"]
+[ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="3_3fn7c"]
+[ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="5_yx1it"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="6_jo1tx"]
+[ext_resource type="Script" uid="uid://ck4yn3hxuobj7" path="res://addons/godot-xr-tools/player/player_body.gd" id="7_ted84"]
 
 [node name="XROrigin3D" type="XROrigin3D" unique_id=1862947237]
 
@@ -12,7 +17,23 @@ tracker = &"left_hand"
 
 [node name="LeftHand" parent="controller_left" unique_id=1416940192 instance=ExtResource("1_l1omc")]
 
+[node name="MovementDirect" parent="controller_left" unique_id=1266591074 instance=ExtResource("2_gqs4i")]
+
+[node name="FunctionPickup" parent="controller_left" unique_id=544756515 instance=ExtResource("3_3fn7c")]
+
 [node name="controller_right" type="XRController3D" parent="." unique_id=1566616533]
 tracker = &"right_hand"
 
 [node name="RightHand" parent="controller_right" unique_id=2014561598 instance=ExtResource("2_gc7y7")]
+
+[node name="MovementTurn" parent="controller_right" unique_id=11713724 instance=ExtResource("5_yx1it")]
+turn_mode = 2
+
+[node name="FunctionPickup" parent="controller_right" unique_id=147946338 instance=ExtResource("3_3fn7c")]
+
+[node name="PlayerBody" type="CharacterBody3D" parent="." unique_id=1773471301 groups=["player_body"] instance=ExtResource("6_jo1tx")]
+process_priority = -100
+process_physics_priority = -100
+collision_layer = 524288
+collision_mask = 1023
+script = ExtResource("7_ted84")
