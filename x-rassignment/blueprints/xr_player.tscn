@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://oh770uvb5aw2"]
 
-[ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/godot-xr-tools/godot-xr-tools/addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="1_l1omc"]
-[ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/godot-xr-tools/godot-xr-tools/addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="2_gc7y7"]
+[ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="1_l1omc"]
+[ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="2_gc7y7"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/addons/godot-xr-tools/player/player_body.tscn" id="3_gc7y7"]
 
 [node name="XROrigin3D" type="XROrigin3D" unique_id=1862947237]
 
@@ -17,4 +18,7 @@ script = null
 tracker = &"right_hand"
 
 [node name="RightHand" parent="controller_right" unique_id=471757212 instance=ExtResource("2_gc7y7")]
+script = null
+
+[node name="PlayerBody" parent="." unique_id=529299175 instance=ExtResource("3_gc7y7")]
 script = null

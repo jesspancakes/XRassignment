@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dgvxjb04qdv7"]
 
 [ext_resource type="Script" uid="uid://cd3bf632mnke7" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://oh770uvb5aw2" path="res://blueprints/xr_player.tscn" id="2_0xm2m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -41,3 +42,5 @@ shape = SubResource("BoxShape3D_0h8yt")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ground" unique_id=715076807]
 mesh = SubResource("BoxMesh_lxte5")
+
+[node name="XROrigin3D" parent="." unique_id=1862947237 instance=ExtResource("2_0xm2m")]
