@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://cd3bf632mnke7" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://oh770uvb5aw2" path="res://blueprints/xr_player.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cm8xffo7np0uw" path="res://blueprints/pickable_object.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cipea66n6ms1q" path="res://blueprints/needle.tscn" id="5_lquwl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -47,4 +49,10 @@ mesh = SubResource("BoxMesh_lxte5")
 [node name="xrplayer" parent="." unique_id=1862947237 instance=ExtResource("2_0xm2m")]
 
 [node name="table" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, -1.2397745)
+transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, -0.7230554)
+
+[node name="PickableObject" parent="." unique_id=783745164 instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14748138, 0.9855659, -0.49291372)
+
+[node name="PickableObject2" parent="." unique_id=540433513 instance=ExtResource("5_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24910328, 1.0442636, -0.55009043)
