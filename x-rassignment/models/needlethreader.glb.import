@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://by28ifa3p6wsv"
-path="res://.godot/imported/pincushion.fbx-1f09f0506fd0523aafc9b8797f43e4ac.scn"
+uid="uid://difsun2ro1hyb"
+path="res://.godot/imported/needlethreader.glb-6bb18a91f4e0064c1022c4284277a68a.scn"
 
 [deps]
 
-source_file="res://models/pincushion.fbx"
-dest_files=["res://.godot/imported/pincushion.fbx-1f09f0506fd0523aafc9b8797f43e4ac.scn"]
+source_file="res://models/needlethreader.glb"
+dest_files=["res://.godot/imported/needlethreader.glb-6bb18a91f4e0064c1022c4284277a68a.scn"]
 
 [params]
 
@@ -32,7 +32,7 @@ meshes/force_disable_compression=false
 skins/use_named_skins=true
 animation/import=true
 animation/fps=30
-animation/trimming=true
+animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
@@ -40,7 +40,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}
-fbx/importer=0
-fbx/allow_geometry_helper_nodes=false
-fbx/embedded_image_handling=1
-fbx/naming_version=2
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

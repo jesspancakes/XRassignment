@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://qqwswssox76h"
-path="res://.godot/imported/table.fbx-415aca57b7dfeb0f13560cf5d938d1b3.scn"
+uid="uid://b40nbdtqlv8r6"
+path="res://.godot/imported/thimble.glb-b56029c2c51efb14f748d2f8539f8a8e.scn"
 
 [deps]
 
-source_file="res://models/table.fbx"
-dest_files=["res://.godot/imported/table.fbx-415aca57b7dfeb0f13560cf5d938d1b3.scn"]
+source_file="res://models/thimble.glb"
+dest_files=["res://.godot/imported/thimble.glb-b56029c2c51efb14f748d2f8539f8a8e.scn"]
 
 [params]
 
@@ -32,7 +32,7 @@ meshes/force_disable_compression=false
 skins/use_named_skins=true
 animation/import=true
 animation/fps=30
-animation/trimming=true
+animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
@@ -40,7 +40,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}
-fbx/importer=0
-fbx/allow_geometry_helper_nodes=false
-fbx/embedded_image_handling=1
-fbx/naming_version=2
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

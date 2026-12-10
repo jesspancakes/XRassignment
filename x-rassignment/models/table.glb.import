@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cfkn7rjj1ex63"
-path="res://.godot/imported/needlethreader.fbx-b7ef7608e23c71e0b5591e6ab6dc701d.scn"
+uid="uid://co4pbw5bnheo5"
+path="res://.godot/imported/table.glb-3be5313d7e6d399de8beb382bbc874dc.scn"
 
 [deps]
 
-source_file="res://models/needlethreader.fbx"
-dest_files=["res://.godot/imported/needlethreader.fbx-b7ef7608e23c71e0b5591e6ab6dc701d.scn"]
+source_file="res://models/table.glb"
+dest_files=["res://.godot/imported/table.glb-3be5313d7e6d399de8beb382bbc874dc.scn"]
 
 [params]
 
@@ -32,7 +32,7 @@ meshes/force_disable_compression=false
 skins/use_named_skins=true
 animation/import=true
 animation/fps=30
-animation/trimming=true
+animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
@@ -40,7 +40,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}
-fbx/importer=0
-fbx/allow_geometry_helper_nodes=false
-fbx/embedded_image_handling=1
-fbx/naming_version=2
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1
