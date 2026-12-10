@@ -22,7 +22,9 @@ ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
 
 [sub_resource type="Environment" id="Environment_0xm2m"]
-background_mode = 2
+background_mode = 1
+background_color = Color(0.6392157, 0.6392157, 0.6392157, 0)
+background_energy_multiplier = 0.82
 sky = SubResource("Sky_ig7tw")
 glow_enabled = true
 
