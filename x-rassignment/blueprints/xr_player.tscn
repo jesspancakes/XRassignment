@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="3_3fn7c"]
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="5_yx1it"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="6_jo1tx"]
-[ext_resource type="Script" uid="uid://ck4yn3hxuobj7" path="res://addons/godot-xr-tools/player/player_body.gd" id="7_ted84"]
 
 [node name="XROrigin3D" type="XROrigin3D" unique_id=1862947237]
 
@@ -31,9 +30,4 @@ turn_mode = 2
 
 [node name="FunctionPickup" parent="controller_right" unique_id=147946338 instance=ExtResource("3_3fn7c")]
 
-[node name="PlayerBody" type="CharacterBody3D" parent="." unique_id=1773471301 groups=["player_body"] instance=ExtResource("6_jo1tx")]
-process_priority = -100
-process_physics_priority = -100
-collision_layer = 524288
-collision_mask = 1023
-script = ExtResource("7_ted84")
+[node name="PlayerBody" parent="." unique_id=1773471301 instance=ExtResource("6_jo1tx")]
