@@ -59,7 +59,7 @@ transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kcyqt")
 
 [node name="GrabPointHandLeft" parent="." index="2" unique_id=1545681569 instance=ExtResource("2_kcyqt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044090807, 0.034031004, -0.09449193)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.105731666, 0.008407485, 0.002131544)
 
 [node name="GrabPointHandRight" parent="." index="3" unique_id=1582090479 instance=ExtResource("3_a36e7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040596128, 0.027176157, -0.09251584)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.101350315, 0.010845732, 3.6805868e-06)

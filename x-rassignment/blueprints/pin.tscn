@@ -19,7 +19,7 @@ transform = Transform3D(-4.371139e-11, -0.001, 0, 0.001, -4.371139e-11, 0, 0, 0,
 mesh = ExtResource("2_gbt0q")
 
 [node name="GrabPointHandLeft" parent="." index="2" unique_id=1545681569 instance=ExtResource("3_wjvje")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044090807, 0.034031004, -0.09449193)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.009901978, 0.018354222, -0.01534383)
 
 [node name="GrabPointHandRight" parent="." index="3" unique_id=1582090479 instance=ExtResource("4_k5dok")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040596128, 0.027176157, -0.09251584)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0048808903, 0.011499375, 0.01709427)

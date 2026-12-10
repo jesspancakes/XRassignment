@@ -76,22 +76,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24910328, 1.0442636, -0.55
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76161885, 0.87281024, -0.55321425)
 
 [node name="safetypin" parent="." unique_id=121353497 instance=ExtResource("7_272bh")]
-transform = Transform3D(-0.054078814, 0, -0.99853665, 0, 1, 0, 0.99853665, 0, -0.054078814, -1.643068, 0.88474566, 0.09998739)
+transform = Transform3D(-0.99999994, -8.742278e-08, -3.8213705e-15, 0, -4.371139e-08, 0.99999994, -8.742277e-08, 1, 4.3711385e-08, -1.5854366, 0.88474566, 0.09998739)
 
 [node name="stitchrip" parent="." unique_id=1562705737 instance=ExtResource("8_kek77")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.542713, 0.9745158, 0.58523977)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.542713, 0.9745158, 0.58523977)
 
 [node name="thimble" parent="." unique_id=1365253167 instance=ExtResource("9_4c57u")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.486014, 0.86362195, 1.0104612)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.486014, 0.86362195, 1.0104612)
 
 [node name="fabricshears" parent="." unique_id=1345405481 instance=ExtResource("10_ycdy4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6081178, 1.025227, 1.8746622)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.6081178, 1.025227, 1.9271076)
 
-[node name="fabricshears2" parent="." unique_id=775682162 instance=ExtResource("11_w48qg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18633652, 0.8694476, 2.0064535)
+[node name="pin" parent="." unique_id=775682162 instance=ExtResource("11_w48qg")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.18633652, 0.8694476, 2.0064535)
 
 [node name="spool1" parent="." unique_id=1432123513 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47564667, 0.853335, 1.9798362)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36588213, 0.853335, 1.9047226)
 
 [node name="spool2" parent="." unique_id=1699816564 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3479017, 0.8049644, 1.9375548)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09207207, 0.8666096, 1.8511825)

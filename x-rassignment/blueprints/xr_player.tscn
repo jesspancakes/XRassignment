@@ -18,9 +18,10 @@ tracker = &"left_hand"
 
 [node name="LeftHand" parent="controller_left" unique_id=1416940192 instance=ExtResource("1_l1omc")]
 
-[node name="MovementDirect" parent="controller_left" unique_id=1266591074 instance=ExtResource("2_gqs4i")]
-
 [node name="FunctionPickup" parent="controller_left" unique_id=544756515 instance=ExtResource("3_3fn7c")]
+
+[node name="MovementDirect" parent="controller_left" unique_id=2146295232 instance=ExtResource("2_gqs4i")]
+strafe = true
 
 [node name="controller_right" type="XRController3D" parent="." unique_id=1566616533]
 tracker = &"right_hand"

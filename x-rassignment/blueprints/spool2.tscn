@@ -11,15 +11,15 @@ size = Vector3(0.22887464, 0.19933507, 0.21402074)
 [node name="spool2" unique_id=783745164 instance=ExtResource("1_j6na4")]
 
 [node name="CollisionShape3D" parent="." index="0"]
-transform = Transform3D(0.0004726552, 0, 0, 0, 0.0004726552, 0, 0, 0, 0.0004726552, 0.021146389, 0.07626139, 0.03803499)
+transform = Transform3D(0.0004726552, 0, 0, 0, 0.0004726552, 0, 0, 0, 0.0004726552, 0.021146389, 0.024896123, -0.009450696)
 shape = SubResource("BoxShape3D_lxte5")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." index="1" unique_id=1585389406]
-transform = Transform3D(-2.0660414e-11, 0.0004726552, 0, -0.0004726552, -2.0660414e-11, 0, 0, 0, 0.0004726552, -0.010233616, 0.091868535, 0.053875294)
+transform = Transform3D(-2.0660414e-11, 0.0004726552, 0, -0.0004726552, -2.0660414e-11, 0, 0, 0, 0.0004726552, -0.010233616, 0.04050327, 0.0063896067)
 mesh = ExtResource("2_j6na4")
 
 [node name="GrabPointHandLeft" parent="." index="2" unique_id=1545681569 instance=ExtResource("3_lvr18")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044090807, 0.034031004, -0.09449193)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.034557596, 0.034031004, -0.0032263715)
 
 [node name="GrabPointHandRight" parent="." index="3" unique_id=1582090479 instance=ExtResource("4_ikrx1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040596128, 0.027176157, -0.09251584)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024874523, 0.027176157, -0.0014926642)
