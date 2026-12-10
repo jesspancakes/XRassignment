@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://chlmppqkc6wr0"
-path="res://.godot/imported/fabricshears.glb-ec2f12621dec6f4c92fa398b69de0fcd.scn"
+uid="uid://dcm8ov3e5obs8"
+path="res://.godot/imported/fabricshears1.glb-972af8964b5e54a30720e475a102efd8.scn"
 
 [deps]
 
-source_file="res://models/fabricshears.glb"
-dest_files=["res://.godot/imported/fabricshears.glb-ec2f12621dec6f4c92fa398b69de0fcd.scn"]
+source_file="res://models/fabricshears1.glb"
+dest_files=["res://.godot/imported/fabricshears1.glb-972af8964b5e54a30720e475a102efd8.scn"]
 
 [params]
 

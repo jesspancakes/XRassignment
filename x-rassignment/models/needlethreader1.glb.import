@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://difsun2ro1hyb"
-path="res://.godot/imported/needlethreader.glb-6bb18a91f4e0064c1022c4284277a68a.scn"
+uid="uid://b8cpm0bbtnjx1"
+path="res://.godot/imported/needlethreader1.glb-6d2718ed983ebf076b81913820290e53.scn"
 
 [deps]
 
-source_file="res://models/needlethreader.glb"
-dest_files=["res://.godot/imported/needlethreader.glb-6bb18a91f4e0064c1022c4284277a68a.scn"]
+source_file="res://models/needlethreader1.glb"
+dest_files=["res://.godot/imported/needlethreader1.glb-6d2718ed983ebf076b81913820290e53.scn"]
 
 [params]
 
