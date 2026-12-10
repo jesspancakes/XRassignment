@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c5ysgoejmiv11"]
+
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_2s6gv"]
+[ext_resource type="ArrayMesh" uid="uid://bvkh2mrq4kw7p" path="res://meshes/safetypin.tres" id="2_2s6gv"]
+[ext_resource type="PackedScene" uid="uid://c25yxb0vt53vc" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_left.tscn" id="3_m7jdy"]
+[ext_resource type="PackedScene" uid="uid://ctw7nbntd5pcj" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_right.tscn" id="4_j4u6f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lxte5"]
+size = Vector3(0.29136926, 0.13937683, 0.08545866)
+
+[node name="safetypin" unique_id=783745164 instance=ExtResource("1_2s6gv")]
+
+[node name="CollisionShape3D" parent="." index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0014245808, 0.06055755, -0.007792987)
+shape = SubResource("BoxShape3D_lxte5")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="1" unique_id=1585389406]
+transform = Transform3D(0.005, 0, 0, 0, 0.005, 0, 0, 0, 0.005, 0.09326324, 0, 0)
+mesh = ExtResource("2_2s6gv")
+
+[node name="GrabPointHandLeft" parent="." index="2" unique_id=1545681569 instance=ExtResource("3_m7jdy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044090807, 0.034031004, -0.09449193)
+
+[node name="GrabPointHandRight" parent="." index="3" unique_id=1582090479 instance=ExtResource("4_j4u6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040596128, 0.027176157, -0.09251584)

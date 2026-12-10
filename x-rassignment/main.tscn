@@ -5,6 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://cm8xffo7np0uw" path="res://blueprints/pickable_object.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cipea66n6ms1q" path="res://blueprints/needle.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://c5gipb8pun8yi" path="res://blueprints/pincushion.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://c5ysgoejmiv11" path="res://blueprints/safetypin.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://cjekjngghvxqb" path="res://blueprints/stitchripper.tscn" id="8_kek77"]
+[ext_resource type="PackedScene" uid="uid://cmircgk5bmsiq" path="res://blueprints/thimble.tscn" id="9_4c57u"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -51,8 +55,23 @@ mesh = SubResource("BoxMesh_lxte5")
 [node name="table" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
 transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, -0.7230554)
 
+[node name="table2" parent="." unique_id=324865854 instance=ExtResource("4_1bvp3")]
+transform = Transform3D(-1.3164421e-08, 0, 0.33067524, 0, 0.39717126, 0, -0.30116683, 0, -1.4454274e-08, -1.6856958, 0.8311368, 0.62336355)
+
 [node name="PickableObject" parent="." unique_id=783745164 instance=ExtResource("3_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14748138, 0.9855659, -0.49291372)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14748138, 0.9855659, -0.5570619)
 
 [node name="PickableObject2" parent="." unique_id=540433513 instance=ExtResource("5_lquwl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24910328, 1.0442636, -0.55009043)
+
+[node name="pincushion" parent="." unique_id=1043486244 instance=ExtResource("6_7mycd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76161885, 0.87281024, -0.55321425)
+
+[node name="safetypin" parent="." unique_id=121353497 instance=ExtResource("7_272bh")]
+transform = Transform3D(-0.054078814, 0, -0.99853665, 0, 1, 0, 0.99853665, 0, -0.054078814, -1.643068, 0.88474566, 0.09998739)
+
+[node name="stitchrip" parent="." unique_id=1562705737 instance=ExtResource("8_kek77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.542713, 0.9745158, 0.58523977)
+
+[node name="thimble" parent="." unique_id=1365253167 instance=ExtResource("9_4c57u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.486014, 0.86362195, 1.0104612)
