@@ -47,4 +47,4 @@ mesh = SubResource("BoxMesh_lxte5")
 [node name="xrplayer" parent="." unique_id=1862947237 instance=ExtResource("2_0xm2m")]
 
 [node name="table" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9963956, 2.032124, -5.3701224)
+transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, -1.2397745)

@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="5_yx1it"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="6_jo1tx"]
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0h8yt"]
+
 [node name="XROrigin3D" type="XROrigin3D" unique_id=1862947237]
 
 [node name="XRCamera3D" type="XRCamera3D" parent="." unique_id=373601195]
@@ -30,4 +32,7 @@ turn_mode = 2
 
 [node name="FunctionPickup" parent="controller_right" unique_id=147946338 instance=ExtResource("3_3fn7c")]
 
-[node name="PlayerBody" parent="." unique_id=1773471301 instance=ExtResource("6_jo1tx")]
+[node name="PlayerBody" parent="." unique_id=1280404703 instance=ExtResource("6_jo1tx")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerBody" unique_id=888762580]
+shape = SubResource("CapsuleShape3D_0h8yt")
