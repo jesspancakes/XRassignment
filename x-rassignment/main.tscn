@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://cd3bf632mnke7" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://oh770uvb5aw2" path="res://blueprints/xr_player.tscn" id="2_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://cm8xffo7np0uw" path="res://blueprints/pickable_object.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="4_1bvp3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
@@ -46,9 +45,6 @@ shape = SubResource("BoxShape3D_0h8yt")
 mesh = SubResource("BoxMesh_lxte5")
 
 [node name="xrplayer" parent="." unique_id=1862947237 instance=ExtResource("2_0xm2m")]
-
-[node name="PickableObject" parent="." unique_id=783745164 instance=ExtResource("3_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1859558, -0.75320745)
 
 [node name="table" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9963956, 2.032124, -5.3701224)
