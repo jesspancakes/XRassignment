@@ -1,3 +1,29 @@
+#SEWING TOOLS DEMO
+Jess
+C24453362
+TU984/3
+
+VIDEO
+
+An XR demo showing off different sewing tools.
+
+Read the signs about the sewing tools
+Use grab to pick up and inspect tools.
+
+Use the left stick to walk around and the right stick to turn
+Turn your head to look around
+
+LIST OF CLASSES/ASSETS
+REFERENCES
+
+I am most proud of the 3D models in the assignment,
+as I spent a long time working on them.
+
+I learned how to set up the basics of XR in Godot, and how to
+run a Godot project on a VR headset. 
+
+
+
 # XR 26 Class Assignment
 
 For my project, I want to teach the user the basics of sewing!
