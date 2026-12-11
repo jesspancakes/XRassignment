@@ -16,6 +16,9 @@
 [ext_resource type="FontFile" uid="uid://byytr3g6qf1ok" path="res://font/Autography.otf" id="14_vivmo"]
 [ext_resource type="FontFile" uid="uid://btuxa5ts5uqbi" path="res://font/Biro_Script_reduced.otf" id="15_2cqfq"]
 [ext_resource type="PackedScene" uid="uid://cy6hnb16dlq2c" path="res://table_1.tscn" id="16_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://nk6o4n4gfaqh" path="res://table_2.tscn" id="17_cegan"]
+[ext_resource type="PackedScene" uid="uid://m4v7htv2ieq0" path="res://table_3.tscn" id="18_82xsv"]
+[ext_resource type="PackedScene" uid="uid://css67d37bal4i" path="res://table_4.tscn" id="19_getpj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -69,41 +72,38 @@ mesh = SubResource("BoxMesh_lxte5")
 
 [node name="xrplayer" parent="." unique_id=1862947237 instance=ExtResource("2_0xm2m")]
 
-[node name="table3" parent="." unique_id=38441537 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, 2.0616262)
-
 [node name="table2" parent="." unique_id=324865854 instance=ExtResource("4_1bvp3")]
 transform = Transform3D(-2.5800963e-08, 0, 0.33067524, 0, 0.39717126, 0, -0.5902572, 0, -1.4454274e-08, -2.1850557, 0.8311368, 0.62336355)
 
-[node name="PickableObject" parent="." unique_id=783745164 instance=ExtResource("3_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9000714, 0.93340725, -0.72722036)
+[node name="PickableObject" parent="." unique_id=783745164 groups=["button"] instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9578776, 0.93340725, 1.1833997)
 
-[node name="PickableObject2" parent="." unique_id=540433513 instance=ExtResource("5_lquwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.89082265, 1.0442636, -0.706457)
+[node name="PickableObject2" parent="." unique_id=540433513 groups=["needle"] instance=ExtResource("5_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0083482, 1.0442636, 1.8803746)
 
-[node name="pincushion" parent="." unique_id=1043486244 instance=ExtResource("6_7mycd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.89203894, 0.87281024, -0.6993181)
+[node name="pincushion" parent="." unique_id=1043486244 groups=["pincushion"] instance=ExtResource("6_7mycd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1780195, 0.87281024, 0.46049315)
 
-[node name="safetypin" parent="." unique_id=121353497 instance=ExtResource("7_272bh")]
-transform = Transform3D(-0.99999994, -8.742278e-08, -3.8213705e-15, 0, -4.371139e-08, 0.99999994, -8.742277e-08, 1, 4.3711385e-08, 0.068045735, 0.9090019, -0.73257947)
+[node name="safetypin" parent="." unique_id=121353497 groups=["safetypin"] instance=ExtResource("7_272bh")]
+transform = Transform3D(-0.99999994, -8.742278e-08, -3.8213705e-15, 0, -4.371139e-08, 0.99999994, -8.742277e-08, 1, 4.3711385e-08, -2.0736837, 0.9090019, 1.3905609)
 
-[node name="stitchrip" parent="." unique_id=1562705737 instance=ExtResource("8_kek77")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.18145335, 0.9745158, 1.8909253)
+[node name="stitchrip" parent="." unique_id=1562705737 groups=["stitchrip"] instance=ExtResource("8_kek77")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.0477886, 0.98995745, 1.6885499)
 
-[node name="thimble" parent="." unique_id=1365253167 instance=ExtResource("9_4c57u")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.612013, 0.86362195, -0.7164832)
+[node name="thimble" parent="." unique_id=1365253167 groups=["thimble"] instance=ExtResource("9_4c57u")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.0348687, 0.86362195, 0.21644604)
 
-[node name="fabricshears" parent="." unique_id=1345405481 instance=ExtResource("10_ycdy4")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.6081178, 1.025227, 1.9271076)
+[node name="fabricshears" parent="." unique_id=1345405481 groups=["scissors"] instance=ExtResource("10_ycdy4")]
+transform = Transform3D(-0.38268358, 0, 0.9238795, 0, 1, 0, -0.9238795, 0, -0.38268358, -2.026671, 1.025227, -0.3754563)
 
-[node name="pin" parent="." unique_id=775682162 instance=ExtResource("11_w48qg")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.4685707, 0.88641393, -0.7639657)
+[node name="pin" parent="." unique_id=775682162 groups=["pin"] instance=ExtResource("11_w48qg")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.2354817, 0.88641405, -0.22159755)
 
 [node name="spool1" parent="." unique_id=1432123513 groups=["embroidery"] instance=ExtResource("12_vivmo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.113258, 0.853335, 0.8353394)
 
 [node name="spool2" parent="." unique_id=1699816564 groups=["thread"] instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0581074, 0.8666097, 0.37169248)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9439803, 0.8666097, 1.5572243)
 
 [node name="INFOBOARD" type="MeshInstance3D" parent="." unique_id=1617607121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18095571, 1.2868617, 2.4430323)
@@ -161,20 +161,12 @@ font = ExtResource("15_2cqfq")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.5503793, 1.2868617, 0.6210072)
 mesh = SubResource("BoxMesh_0h8yt")
 
-[node name="Label3D" type="Label3D" parent="INFOBOARD3" unique_id=1473168244]
-transform = Transform3D(0.2387169, 0, 0, 0, 0.2387169, 0, 0, 0, 0.2387169, 0.40292582, 0.25081158, 0.07503986)
-pixel_size = 0.0051
-modulate = Color(0.99179035, 0.94892174, 0.8397297, 1)
-outline_modulate = Color(0.06798274, 0.06798274, 0.06798273, 1)
-text = "STITCH RIPPER"
-font = ExtResource("14_vivmo")
-
 [node name="Label3D2" type="Label3D" parent="INFOBOARD3" unique_id=1563240131]
-transform = Transform3D(0.2387169, 0, 0, 0, 0.2387169, 0, 0, 0, 0.2387169, -0.3787766, 0.25081158, 0.07503986)
+transform = Transform3D(0.2387169, 0, 0, 0, 0.2387169, 0, 0, 0, 0.2387169, 0.00054454803, 0.25081158, 0.07503986)
 pixel_size = 0.0051
 modulate = Color(0.99179035, 0.94892174, 0.8397297, 1)
 outline_modulate = Color(0.06798274, 0.06798274, 0.06798273, 1)
-text = "FABRIC SHEARS"
+text = "INSTRUCTIONS"
 font = ExtResource("14_vivmo")
 
 [node name="Label3D6" type="Label3D" parent="INFOBOARD3" unique_id=656969007]
@@ -182,41 +174,18 @@ transform = Transform3D(0.46283117, 0, 0, 0, 0.46283117, 0, 0, 0, 0.46283117, 0.
 pixel_size = 0.0051
 modulate = Color(0.99179035, 0.94892174, 0.8397297, 1)
 outline_modulate = Color(0.06798274, 0.06798274, 0.06798273, 1)
-text = "CUTTING TOOLS"
+text = "SEWING TOOLS DEMO"
 font = ExtResource("14_vivmo")
 
-[node name="Label3D7" type="Label3D" parent="INFOBOARD3" unique_id=1974736300]
-transform = Transform3D(0.24975291, 0, 0, 0, 0.24975291, 0, 0, 0, 0.24975291, 0.40133062, -0.022839189, 0.070888996)
-pixel_size = 0.0051
-modulate = Color(0.99179035, 0.94892174, 0.8397297, 1)
-outline_modulate = Color(0.06666667, 0.06666667, 0.06666667, 0)
-text = "A small, sharp tool used for
-picking up stitches and ripping them.
-Useful for taking apart garments,
-or for fixing mistakes made while
-sewing."
-font = ExtResource("15_2cqfq")
-
 [node name="Label3D8" type="Label3D" parent="INFOBOARD3" unique_id=1692475630]
-transform = Transform3D(0.24975291, 0, 0, 0, 0.24975291, 0, 0, 0, 0.24975291, -0.36016357, -0.031630993, 0.070888996)
+transform = Transform3D(0.24975291, 0, 0, 0, 0.24975291, 0, 0, 0, 0.24975291, 0.002210915, -0.031630993, 0.070888996)
 pixel_size = 0.0051
 modulate = Color(0.99179035, 0.94892174, 0.8397297, 1)
 outline_modulate = Color(0.06666667, 0.06666667, 0.06666667, 0)
-text = "A specialised scissors used in sewing.
-Has a much longer and sharper blade
-compared to a normal scissors, to
-allow them to cut through fabrics
-easily, without snagging and causing fraying"
+text = "Pick up a tool and bring it to the correct table! Read the descriptions at each table
+for help, and to learn more about each tool !"
 font = ExtResource("15_2cqfq")
-
-[node name="table4" parent="." unique_id=1390542917 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 5.583624, 0.8311368, 2.0616262)
-
-[node name="table5" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.63364804, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 0.35310802, 0.8311368, -0.80594563)
-
-[node name="table6" parent="." unique_id=1580241589 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 4.2125854, 0.8311368, -0.80594563)
+font_size = 36
 
 [node name="INFOBOARD2" type="MeshInstance3D" parent="." unique_id=1928184321]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5869777, 1.2868617, 2.4430323)
@@ -401,4 +370,13 @@ text = "THIMBLES"
 font = ExtResource("14_vivmo")
 
 [node name="table1" parent="." unique_id=1549227424 instance=ExtResource("16_2cqfq")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.7390342, 0.05633253, 2.1280587)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4310272, 0.05633253, 2.0839372)
+
+[node name="table3" parent="." unique_id=1511362224 instance=ExtResource("17_cegan")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6783801, 0.8369032, 2.2623515)
+
+[node name="TABLE 3" parent="." unique_id=1362141418 instance=ExtResource("18_82xsv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.567056, 0.8369032, -0.43029696)
+
+[node name="table4" parent="." unique_id=2126309918 instance=ExtResource("19_getpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14706558, 0.80704105, -0.43532145)

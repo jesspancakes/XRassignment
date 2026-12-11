@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://nk6o4n4gfaqh"]
+
+[ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="1_j71k2"]
+[ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_dffcl"]
+[ext_resource type="AudioStream" uid="uid://bf583kv7wsyby" path="res://506054__mellau__button-click-1.wav" id="3_kch0o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f4ekr"]
+
+[node name="table2" type="Node3D" unique_id=1511362224]
+
+[node name="table" parent="." unique_id=636004998 instance=ExtResource("1_j71k2")]
+transform = Transform3D(0.3, 0, 0, 0, 0.397, 0, 0, 0, 0.331, 0.4907813, 0, -0.19054675)
+
+[node name="SnapZone" parent="table" unique_id=1503683840 instance=ExtResource("2_dffcl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4502573, 0.29382718, -0.2040708)
+snap_require = "stitchrip"
+
+[node name="CollisionShape3D" parent="table/SnapZone" index="0"]
+shape = SubResource("BoxShape3D_f4ekr")
+
+[node name="AudioStreamPlayer3D" parent="table/SnapZone" index="1"]
+stream = ExtResource("3_kch0o")
+
+[node name="SnapZone2" parent="table" unique_id=711647124 instance=ExtResource("2_dffcl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3055556, 0.2513738, -0.2040708)
+snap_require = "scissors"
+
+[node name="CollisionShape3D" parent="table/SnapZone2" index="0"]
+shape = SubResource("BoxShape3D_f4ekr")
+
+[node name="AudioStreamPlayer3D" parent="table/SnapZone2" index="1"]
+stream = ExtResource("3_kch0o")
+
+[editable path="table/SnapZone"]
+[editable path="table/SnapZone2"]

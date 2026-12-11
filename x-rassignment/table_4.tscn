@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://css67d37bal4i"]
+
+[ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="1_ycowf"]
+[ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_02gpp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8jfau"]
+
+[node name="table4" type="Node3D" unique_id=2126309918]
+
+[node name="table" parent="." unique_id=636004998 instance=ExtResource("1_ycowf")]
+transform = Transform3D(0.634, 0, 0, 0, 0.397, 0, 0, 0, 0.331, 0.21070766, 0, -0.40822935)
+
+[node name="SnapZone" parent="table" unique_id=738783305 instance=ExtResource("2_02gpp")]
+transform = Transform3D(1, 0, 0, 0, 1.0000006, 0, 0, 0, 1, -1.8499013, 0.26469773, 0.33975548)
+snap_require = "pin"
+
+[node name="CollisionShape3D" parent="table/SnapZone" index="0"]
+shape = SubResource("BoxShape3D_8jfau")
+
+[node name="SnapZone2" parent="table" unique_id=1064725893 instance=ExtResource("2_02gpp")]
+transform = Transform3D(1, 0, 0, 0, 1.0000008, 0, 0, 0, 1, -0.8581642, 0.2646978, 0.33975565)
+snap_require = "pincushion"
+
+[node name="CollisionShape3D" parent="table/SnapZone2" index="0"]
+shape = SubResource("BoxShape3D_8jfau")
+
+[node name="SnapZone3" parent="table" unique_id=570016418 instance=ExtResource("2_02gpp")]
+transform = Transform3D(1, 0, 0, 0, 1.0000011, 0, 0, 0, 1, 0.3898042, 0.26469785, 0.3397557)
+snap_require = "safetypin"
+
+[node name="CollisionShape3D" parent="table/SnapZone3" index="0"]
+shape = SubResource("BoxShape3D_8jfau")
+
+[node name="SnapZone4" parent="table" unique_id=46678842 instance=ExtResource("2_02gpp")]
+transform = Transform3D(1, 0, 0, 0, 1.0000011, 0, 0, 0, 1, 1.9021163, 0.26469785, 0.3397557)
+snap_require = "needle"
+
+[node name="CollisionShape3D" parent="table/SnapZone4" index="0"]
+shape = SubResource("BoxShape3D_8jfau")
+
+[editable path="table/SnapZone"]
+[editable path="table/SnapZone2"]
+[editable path="table/SnapZone3"]
+[editable path="table/SnapZone4"]
