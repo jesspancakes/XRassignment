@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://co4pbw5bnheo5" path="res://models/table.glb" id="1_y1ysa"]
 [ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_baeex"]
+[ext_resource type="AudioStream" uid="uid://bf583kv7wsyby" path="res://506054__mellau__button-click-1.wav" id="3_baeex"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_2cqfq"]
 
@@ -12,6 +13,7 @@ transform = Transform3D(0.3, 0, 0, 0, 0.397, 0, 0, 0, 0.331, -0.35081136, 0, -0.
 
 [node name="SnapZone" parent="table" unique_id=111540170 instance=ExtResource("2_baeex")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4927208, 0.32688716, 0.38868362)
+stash_sound = ExtResource("3_baeex")
 snap_require = "button"
 
 [node name="CollisionShape3D" parent="table/SnapZone" index="0"]
@@ -19,18 +21,11 @@ shape = SubResource("BoxShape3D_2cqfq")
 
 [node name="SnapZone2" parent="table" unique_id=1497608627 instance=ExtResource("2_baeex")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0283318, 0.32688716, 0.38868362)
+stash_sound = ExtResource("3_baeex")
 snap_require = "thimble"
 
 [node name="CollisionShape3D" parent="table/SnapZone2" index="0"]
 shape = SubResource("BoxShape3D_2cqfq")
 
-[node name="SnapZone3" parent="table" unique_id=2092746165 instance=ExtResource("2_baeex")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0283318, 0.32688716, 0.38868362)
-snap_require = "thimble"
-
-[node name="CollisionShape3D" parent="table/SnapZone3" index="0"]
-shape = SubResource("BoxShape3D_2cqfq")
-
 [editable path="table/SnapZone"]
 [editable path="table/SnapZone2"]
-[editable path="table/SnapZone3"]

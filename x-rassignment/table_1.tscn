@@ -15,6 +15,7 @@ transform = Transform3D(-0.3, 0, -2.8936938e-08, 0, 0.397, 0, 2.6226834e-08, 0, 
 
 [node name="SnapZone" parent="table" unique_id=4813730 instance=ExtResource("2_f4ekr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 7.1054274e-15, 0, 1, -1.3763874, 0.28799188, 0.53738314)
+stash_sound = ExtResource("3_f4ekr")
 snap_mode = 1
 snap_require = "embroidery"
 
@@ -27,6 +28,7 @@ stream = ExtResource("3_f4ekr")
 
 [node name="SnapZone2" parent="table" unique_id=1373340912 instance=ExtResource("2_f4ekr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 7.1054274e-15, 0, 1, 1.0201578, 0.28799188, 0.6628244)
+stash_sound = ExtResource("3_f4ekr")
 snap_mode = 1
 snap_require = "thread"
 

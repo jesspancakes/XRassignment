@@ -13,6 +13,7 @@ transform = Transform3D(0.3, 0, 0, 0, 0.397, 0, 0, 0, 0.331, 0.4907813, 0, -0.19
 
 [node name="SnapZone" parent="table" unique_id=1503683840 instance=ExtResource("2_dffcl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4502573, 0.29382718, -0.2040708)
+stash_sound = ExtResource("3_kch0o")
 snap_require = "stitchrip"
 
 [node name="CollisionShape3D" parent="table/SnapZone" index="0"]
@@ -23,6 +24,7 @@ stream = ExtResource("3_kch0o")
 
 [node name="SnapZone2" parent="table" unique_id=711647124 instance=ExtResource("2_dffcl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3055556, 0.2513738, -0.2040708)
+stash_sound = ExtResource("3_kch0o")
 snap_require = "scissors"
 
 [node name="CollisionShape3D" parent="table/SnapZone2" index="0"]

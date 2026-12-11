@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://nk6o4n4gfaqh" path="res://table_2.tscn" id="17_cegan"]
 [ext_resource type="PackedScene" uid="uid://m4v7htv2ieq0" path="res://table_3.tscn" id="18_82xsv"]
 [ext_resource type="PackedScene" uid="uid://css67d37bal4i" path="res://table_4.tscn" id="19_getpj"]
+[ext_resource type="AudioStream" uid="uid://npks5raoxcjo" path="res://My Apartment.mp3" id="20_82xsv"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -380,3 +381,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.567056, 0.8369032, -0.43029
 
 [node name="table4" parent="." unique_id=2126309918 instance=ExtResource("19_getpj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14706558, 0.80704105, -0.43532145)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1349649632]
+stream = ExtResource("20_82xsv")
+autoplay = true
