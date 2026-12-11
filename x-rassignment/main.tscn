@@ -72,7 +72,7 @@ mesh = SubResource("BoxMesh_lxte5")
 transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, -0.18430948, 0.8311368, 2.0616262)
 
 [node name="table2" parent="." unique_id=324865854 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(-1.3164421e-08, 0, 0.33067524, 0, 0.39717126, 0, -0.30116683, 0, -1.4454274e-08, -1.6856958, 0.8311368, 0.62336355)
+transform = Transform3D(-2.5800963e-08, 0, 0.33067524, 0, 0.39717126, 0, -0.5902572, 0, -1.4454274e-08, -2.1850557, 0.8311368, 0.62336355)
 
 [node name="PickableObject" parent="." unique_id=783745164 instance=ExtResource("3_h2yge")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.597269, 0.93340725, -0.72722036)
@@ -99,52 +99,10 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.6
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.4685707, 0.88641393, -0.7639657)
 
 [node name="spool1" parent="." unique_id=1432123513 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2606244, 0.853335, 1.9809042)
-
-[node name="spool3" parent="." unique_id=772024456 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3936336, 0.853335, 2.1776872)
-
-[node name="spool4" parent="." unique_id=778801891 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2892575, 0.853335, 2.2394848)
-
-[node name="spool5" parent="." unique_id=1423370770 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4792552, 0.853335, 2.2543259)
-
-[node name="spool6" parent="." unique_id=1233530002 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3748791, 0.853335, 2.3161235)
-
-[node name="spool7" parent="." unique_id=976628671 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.178013, 0.853335, 2.1942043)
-
-[node name="spool8" parent="." unique_id=1248952956 instance=ExtResource("12_vivmo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.073637, 0.853335, 2.256002)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.039435, 0.853335, 1.9809042)
 
 [node name="spool2" parent="." unique_id=1699816564 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3969766, 0.8666097, 1.9853905)
-
-[node name="spool9" parent="." unique_id=1405578709 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.651673, 0.8666097, 2.2379913)
-
-[node name="spool10" parent="." unique_id=592901664 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5928813, 0.8666097, 2.1328697)
-
-[node name="spool11" parent="." unique_id=944009880 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5555812, 0.8666097, 2.280758)
-
-[node name="spool12" parent="." unique_id=1553720066 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4967896, 0.8666097, 2.1756363)
-
-[node name="spool13" parent="." unique_id=49051520 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4296463, 0.8666097, 2.268105)
-
-[node name="spool14" parent="." unique_id=2043370323 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3708546, 0.8666097, 2.1629834)
-
-[node name="spool15" parent="." unique_id=1228330301 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2685373, 0.8666097, 2.2349217)
-
-[node name="spool16" parent="." unique_id=1676825589 instance=ExtResource("13_2cqfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2097456, 0.8666097, 2.1298)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.175787, 0.8666097, 1.9853905)
 
 [node name="INFOBOARD" type="MeshInstance3D" parent="." unique_id=1617607121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18095571, 1.2868617, 2.4430323)
@@ -199,7 +157,7 @@ easily, without snagging and causing fraying"
 font = ExtResource("15_2cqfq")
 
 [node name="INFOBOARD3" type="MeshInstance3D" parent="." unique_id=354163907]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.0644846, 1.2868617, 0.6210072)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.5503793, 1.2868617, 0.6210072)
 mesh = SubResource("BoxMesh_0h8yt")
 
 [node name="Label3D" type="Label3D" parent="INFOBOARD3" unique_id=1473168244]
@@ -251,7 +209,7 @@ easily, without snagging and causing fraying"
 font = ExtResource("15_2cqfq")
 
 [node name="table4" parent="." unique_id=1390542917 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 1.8048134, 0.8311368, 2.0616262)
+transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 2.583624, 0.8311368, 2.0616262)
 
 [node name="table5" parent="." unique_id=636004998 instance=ExtResource("4_1bvp3")]
 transform = Transform3D(0.50378245, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 0.078936666, 0.8311368, -0.80594563)
@@ -260,7 +218,7 @@ transform = Transform3D(0.50378245, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 0.
 transform = Transform3D(0.30116683, 0, 0, 0, 0.39717126, 0, 0, 0, 0.33067524, 2.9097831, 0.8311368, -0.80594563)
 
 [node name="INFOBOARD2" type="MeshInstance3D" parent="." unique_id=1928184321]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8081672, 1.2868617, 2.4430323)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5869777, 1.2868617, 2.4430323)
 mesh = SubResource("BoxMesh_0h8yt")
 
 [node name="Label3D" type="Label3D" parent="INFOBOARD2" unique_id=154838060]

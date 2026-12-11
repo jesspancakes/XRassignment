@@ -29,6 +29,19 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/godot-xr-tools/plugin.cfg")
 
+[global_group]
+
+embroidery=""
+thread=""
+stitchrip=""
+scissors=""
+pincushion=""
+pin=""
+safetypin=""
+needle=""
+button=""
+thimble=""
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
